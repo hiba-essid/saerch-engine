@@ -8,8 +8,9 @@ echo ================================================
 echo.
 
 REM Vérifier que nous sommes dans le bon répertoire
-if not exist "backend\main_fixed.py" (
+if not exist "backend\main_simple.py" (
     echo Erreur: Ce script doit etre execute depuis le repertoire search-engine
+    echo Repertoire actuel: %CD%
     pause
     exit /b 1
 )
